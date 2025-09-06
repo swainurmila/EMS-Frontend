@@ -1,0 +1,17 @@
+{
+  "login": "लॉगिन",
+  "email": "ईमेल",
+  "password": "पासवर्ड",
+  "logout": "लॉगआउट",
+  "dashboard": "डैशबोर्ड",
+  "welcome": "डैशबोर्ड में आपका स्वागत है!",
+  "required_field": "यह फ़ील्ड आवश्यक है",
+  "invalid_email": "अमान्य ईमेल",
+  "password_min": "पासवर्ड कम से कम 6 अक्षरों का होना चाहिए",
+  "home_menu": "होम",
+  "serveces_menu": "सेवाएँ",
+  "event_menu": "इवेंट",
+  "gallery_menu": "गैलरी",
+  "contact_menu": "संपर्क करें",
+  "serveces_decoration_menu": "सजावट"
+}

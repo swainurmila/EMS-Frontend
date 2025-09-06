@@ -1,0 +1,12 @@
+.other_locs {
+  color: rgb(153, 153, 153);
+  font-size: 12px;
+  cursor: pointer;
+  text-align: left;
+  line-height: 18px;
+  text-decoration: none;
+  max-width: 160px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}

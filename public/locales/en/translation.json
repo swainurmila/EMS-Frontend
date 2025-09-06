@@ -1,0 +1,18 @@
+{
+  "login": "Login",
+  "email": "Email",
+  "password": "Password",
+  "logout": "Logout",
+  "dashboard": "Dashboard",
+  "welcome": "Welcome to the Dashboard!",
+  "required_field": "This field is required",
+  "invalid_email": "Invalid email",
+  "password_min": "Password must be at least 6 characters",
+  "home_menu": "Home",
+  "serveces_menu": "Services",
+  "event_menu": "Event",
+  "gallery_menu": "Gallery",
+  "contact_menu": "Contact Us",
+  "serveces_decoration_menu": "Decoration",
+  "logintext": "Great to see you again, let's get started!"
+}
